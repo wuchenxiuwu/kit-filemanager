@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 暴露整个外部存储，使文件管理器能用系统查看器打开任意文件 -->
+    <root-path name="root" path="." />
+</paths>

@@ -1,0 +1,32 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_internal"
+            android:icon="@drawable/ic_storage"
+            android:title="@string/bookmark_internal" />
+        <item
+            android:id="@+id/nav_download"
+            android:icon="@drawable/ic_download"
+            android:title="@string/bookmark_download" />
+        <item
+            android:id="@+id/nav_dcim"
+            android:icon="@drawable/ic_image"
+            android:title="@string/bookmark_dcim" />
+        <item
+            android:id="@+id/nav_pictures"
+            android:icon="@drawable/ic_image"
+            android:title="@string/bookmark_pictures" />
+        <item
+            android:id="@+id/nav_music"
+            android:icon="@drawable/ic_audio"
+            android:title="@string/bookmark_music" />
+        <item
+            android:id="@+id/nav_movies"
+            android:icon="@drawable/ic_video"
+            android:title="@string/bookmark_movies" />
+        <item
+            android:id="@+id/nav_root"
+            android:icon="@drawable/ic_folder"
+            android:title="@string/bookmark_root" />
+    </group>
+</menu>

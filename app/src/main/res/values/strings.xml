@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">kit文件管理器</string>
+
+    <string name="action_new_folder">新建文件夹</string>
+    <string name="action_refresh">刷新</string>
+    <string name="action_select_all">全选</string>
+    <string name="action_rename">重命名</string>
+    <string name="action_sync">同步</string>
+
+    <string name="hint_new_folder">文件夹名称</string>
+
+    <string name="dialog_ok">确定</string>
+    <string name="dialog_cancel">取消</string>
+
+    <string name="empty_folder">（空文件夹）</string>
+
+    <string name="bookmark_internal">内部存储</string>
+    <string name="bookmark_download">下载</string>
+    <string name="bookmark_dcim">相册</string>
+    <string name="bookmark_pictures">图片</string>
+    <string name="bookmark_music">音乐</string>
+    <string name="bookmark_movies">影片</string>
+    <string name="bookmark_root">根目录</string>
+
+    <string name="properties_title">属性</string>
+    <string name="prop_name">名称：%1$s</string>
+    <string name="prop_path">路径：%1$s</string>
+    <string name="prop_size">大小：%1$s</string>
+    <string name="prop_modified">修改时间：%1$s</string>
+    <string name="prop_type">类型：%1$s</string>
+    <string name="prop_perms">权限：%1$s</string>
+
+    <string name="toast_copied">已复制 %1$d 项到对面窗口</string>
+    <string name="toast_moved">已移动 %1$d 项到对面窗口</string>
+    <string name="toast_deleted">已删除 %1$d 项</string>
+    <string name="toast_nothing_selected">未选中任何文件</string>
+    <string name="toast_need_all_files_access">删除失败：请先授予「所有文件访问」权限</string>
+    <string name="toast_op_fail">操作失败，请检查对面窗口目录权限</string>
+    <string name="toast_folder_exists">文件夹已存在</string>
+    <string name="toast_rename_fail">重命名失败（名称可能已存在）</string>
+    <string name="toast_no_app">没有可打开该文件的应用</string>
+
+    <string name="popup_action_copy">复制</string>
+    <string name="popup_action_move">移动</string>
+    <string name="popup_action_delete">删除</string>
+    <string name="popup_action_rename">重命名</string>
+    <string name="popup_action_properties">属性</string>
+    <string name="popup_action_open_with">打开方式</string>
+    <string name="dialog_delete_confirm_title">删除 %1$d 项？</string>
+    <string name="dialog_delete_confirm_msg">此操作无法撤销。</string>
+    <string name="dialog_path_jump_title">跳转</string>
+    <string name="dialog_path_jump_paste">粘贴</string>
+    <string name="hint_path_jump">输入完整路径跳转</string>
+</resources>

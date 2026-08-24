@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--路径跳转对话框：标题"跳转" + 路径输入框 + 三个文本按钮（粘贴/取消/确定） -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="20dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="4dp">
+
+    <EditText
+        android:id="@+id/pathInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_path_jump"
+        android:inputType="textUri"
+        android:singleLine="true"
+        android:textSize="15sp"
+        android:padding="12dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="4dp">
+
+        <Button
+            android:id="@+id/btnPaste"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="72dp"
+            android:paddingHorizontal="12dp"
+            android:textColor="?attr/colorPrimary"
+            android:text="@string/dialog_path_jump_paste" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/btnCancel"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="72dp"
+            android:paddingHorizontal="12dp"
+            android:textColor="?attr/colorPrimary"
+            android:text="@string/dialog_cancel" />
+
+        <Button
+            android:id="@+id/btnOk"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:minWidth="72dp"
+            android:paddingHorizontal="12dp"
+            android:textColor="?attr/colorPrimary"
+            android:text="@string/dialog_ok" />
+    </LinearLayout>
+</LinearLayout>

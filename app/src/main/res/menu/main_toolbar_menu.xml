@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <!-- 右上角系统 ⋮ 收纳菜单：同步 / 全选 / 刷新 / 新建文件夹 -->
+    <item
+        android:id="@+id/action_sync"
+        android:icon="@drawable/ic_sync"
+        android:title="@string/action_sync"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_overflow_select_all"
+        android:icon="@drawable/ic_select_all"
+        android:title="@string/action_select_all"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_overflow_refresh"
+        android:icon="@android:drawable/ic_menu_rotate"
+        android:title="@string/action_refresh"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_overflow_new_folder"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="@string/action_new_folder"
+        app:showAsAction="never" />
+</menu>
